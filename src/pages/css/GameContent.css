@@ -1,0 +1,120 @@
+/* src/pages/css/GameContent.css */
+.game-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background-color: var(--bg-dark);
+  overflow: hidden; /* Prevent the whole container from scrolling */
+  gap: 25px;
+  height: 100%;
+}
+
+.location-header {
+  text-align: center;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.location-header h1 {
+  font-size: 32px;
+  color: var(--accent-color);
+  font-family: 'Georgia', serif;
+}
+
+/* 基础内容区块 - 恢复原样：左对齐灰盒 */
+.content-section {
+  background: var(--bg-panel);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  line-height: 1.6;
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* 卡片式内容区块 - 居中布局 */
+.card-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+/* 卡片式内容区块 - 左对齐布局 */
+.card-section-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.section-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* 卡片式布局容器 - 居中 */
+.card-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+/* 卡片式布局容器 - 左对齐 */
+.card-container-left {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+/* 单个卡片样式 */
+.game-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--text-main);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.game-card:hover {
+  border-color: var(--accent-color);
+  background: var(--hover-color);
+  transform: translateY(-2px);
+}
+
+.interaction-log {
+  flex: 1; /* Occupy remaining space */
+  background: #111;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 15px;
+  overflow-y: auto;
+  font-family: 'Consolas', 'Courier New', monospace;
+  color: #88ff88; /* Classic terminal green */
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: left;
+}

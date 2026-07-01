@@ -1,0 +1,137 @@
+/* --- DND Fantasy Theme Dialog --- */
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(3px);
+}
+
+.dialog-container {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  border: 2px solid #c5a059;
+  border-radius: 4px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7), inset 0 0 15px rgba(0, 0, 0, 0.5);
+  min-width: 320px;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: 'Georgia', serif;
+}
+
+.dialog-header {
+  padding: 12px 20px;
+  background-color: #1a1a1a;
+  border-bottom: 2px solid #c5a059;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dialog-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #c5a059;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #c5a059;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: #fff;
+}
+
+.dialog-body {
+  padding: 25px;
+  background-color: #2a2a2a;
+  overflow-y: auto;
+}
+
+/* --- Login/Reg Specific Styles --- */
+.login-dialog-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.input-group label {
+  width: 80px;
+  font-size: 15px;
+  color: #c5a059;
+  font-weight: bold;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 8px;
+  background-color: #3d3d3d;
+  color: #e0e0e0;
+  border: 1px solid #555;
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #c5a059;
+}
+
+.action-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.action-group button {
+  background-color: #c5a059;
+  color: #1a1a1a;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.2s;
+}
+
+.action-group button:hover {
+  background-color: #e0b86d;
+}
+
+.switch-link {
+  font-size: 13px;
+  color: #c5a059;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.switch-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
